@@ -65,7 +65,7 @@ def od(B,ms,tm):
   s=0
   if m==tm:s+=1<<30
   if m[1]:s+=(1<<20)+(sum(3 if B[c]in(2,4)else 1 for c in m[1])<<8)+len(m[1])
-  return-s
+  return -s
  ms.sort(key=k)
 class Ab(Exception):pass
 def qs(B,sd,al,be,pl,nc):
@@ -114,7 +114,7 @@ def ps(pos):
  return[".bBwW".index(c)for c in w[0]],0 if w[1]=="b"else 1,int(w[2])
 def ch(pos,pl=0):
  global nd,CV,RB
- CV=20000 if pl<120 else 12000 if pl<220 else 6000
+ CV=(20000,12000,6000)[(pl>=120)+(pl>=220)]
  B,sd,nc=ps(pos);TT.clear();ms=gn(B,sd)
  if len(ms)<=1:return"".join(N[s]for s in ms[0][0])if ms else None
  RB=ms[0];nd=0
