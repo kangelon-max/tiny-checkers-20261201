@@ -115,7 +115,7 @@ def ps(pos):
 def ch(pos,pl=0):
  global nd,CV,RB
  CV=20000 if pl<120 else 12000 if pl<220 else 6000
- B,sd,nc=ps(pos);ms=gn(B,sd)
+ B,sd,nc=ps(pos);TT.clear();ms=gn(B,sd)
  if len(ms)<=1:return"".join(N[s]for s in ms[0][0])if ms else None
  RB=ms[0];nd=0
  for dp in range(1,42):
